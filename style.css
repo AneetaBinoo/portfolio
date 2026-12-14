@@ -128,3 +128,23 @@ h1 { font-size: clamp(2.85rem, 7vw, 6.6rem); font-weight: 850; margin-block: .6r
   nav { align-items: flex-start; }
   .links { min-width: 0; flex: 1 1 14rem; justify-content: flex-end; }
 }
+
+.hero { background: var(--ice); color: var(--ink); }
+.hero .button.light { background: var(--blue); color: var(--ice); border-color: var(--blue); }
+.hero .button.outline { color: inherit; border-color: currentColor; }
+.hero .impact { color: var(--ice); }
+.hero .portrait { border-color: var(--blue); }
+.hero h1 { font-family: Georgia, serif; font-weight: 700; letter-spacing: -.065em; }
+.overview { border-top: 1px solid var(--blue); }
+.overview-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.35rem; }
+.overview-grid a { padding: 1rem 0; border-top: 2px solid var(--blue); text-decoration: none; }
+.overview-grid a:hover h3 { text-decoration: underline; }
+.overview-grid h3 { margin-bottom: .65rem; }
+.publications { background: var(--ink); color: var(--ice); }
+.publications .label { color: inherit; }
+.publications .role { border-color: var(--ice); }
+[data-theme="dark"] .hero { color: var(--ice); background: var(--ink); }
+[data-theme="dark"] .overview, [data-theme="dark"] .overview-grid a { border-color: var(--ice); }
+@media (max-width: 760px) {
+  .overview-grid { grid-template-columns: 1fr; gap: .25rem; }
+}
