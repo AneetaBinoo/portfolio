@@ -8,6 +8,7 @@
   --copper: #9a4416;
   --teal: #17655f;
   --line: #b8ccc7;
+  --control-line: rgb(13 35 38 / 22%);
   --header: rgb(243 247 246 / 94%);
   --hero-light: rgb(42 140 134 / 19%);
   --hero-warm: rgb(240 165 122 / 22%);
@@ -28,6 +29,7 @@
   --copper: #f0a57a;
   --teal: #7fd8c4;
   --line: #355451;
+  --control-line: rgb(255 255 255 / 18%);
   --header: rgb(5 20 22 / 94%);
   --hero-light: rgb(20 130 128 / 32%);
   --hero-warm: rgb(240 165 122 / 14%);
@@ -70,22 +72,48 @@ h1 { font-size: clamp(3rem, 7.6vw, 6.65rem); font-weight: 820; letter-spacing: -
 .actions { margin-top: 1.6rem; }
 .button, .theme-toggle, .project-filters button {
   display: inline-flex;
-  min-height: 2.75rem;
   align-items: center;
-  border: 1px solid var(--line);
+  justify-content: center;
+  min-height: 2.75rem;
+  border: 1px solid var(--control-line);
   border-radius: 999px;
-  padding: .45rem .95rem;
-  background: var(--surface);
+  background: transparent;
   color: var(--text);
   font: inherit;
-  font-weight: 650;
+  font-weight: 600;
+  letter-spacing: -.005em;
   text-decoration: none;
   cursor: pointer;
+  transition: transform .25s ease, background-color .25s, border-color .25s, color .25s;
 }
-.button:hover, .theme-toggle:hover, .project-filters button:hover { border-color: var(--copper); color: var(--copper); }
-.light, .project-filters button[aria-pressed="true"] { color: var(--button-text); background: var(--button); border-color: var(--button); }
-.light:hover, .project-filters button[aria-pressed="true"]:hover { color: var(--button-text); text-decoration: underline; }
-.outline { background: transparent; }
+.button {
+  padding: .8rem 1.35rem;
+  font-size: .95rem;
+  white-space: nowrap;
+}
+.project-filters button { padding: .4rem .9rem; font-size: .875rem; }
+.button:hover, .theme-toggle:hover, .project-filters button:hover {
+  border-color: var(--copper);
+  color: var(--copper);
+}
+.button:hover { transform: translateY(-2px); }
+.light, .project-filters button[aria-pressed="true"] {
+  color: var(--button-text);
+  background: var(--button);
+  border-color: var(--button);
+}
+.light:hover, .project-filters button[aria-pressed="true"]:hover {
+  color: var(--button-text);
+  background: color-mix(in srgb, var(--button) 88%, white);
+  border-color: transparent;
+}
+.theme-toggle { width: 2.75rem; padding: 0; background: var(--surface); font-size: 1.3rem; line-height: 1; }
+.theme-toggle[aria-pressed="true"] .theme-moon,
+.theme-toggle[aria-pressed="false"] .theme-sun { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .button, .theme-toggle, .project-filters button { transition: none; }
+  .button:hover { transform: none; }
+}
 .portrait {
   display: block;
   width: 100%;
