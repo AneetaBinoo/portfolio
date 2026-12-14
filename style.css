@@ -171,3 +171,5 @@ h1 { font-size: clamp(3rem, 7.6vw, 6.65rem); font-weight: 820; letter-spacing: -
   .role, .overview-grid, .cards, .impact dl { grid-template-columns: 1fr; }
   .impact dl div { display: grid; grid-template-columns: 5.4rem 1fr; }
 }
+
+.education .gpa { color: var(--copper); font-style: italic; font-weight: 700; white-space: nowrap; }
