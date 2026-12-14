@@ -221,3 +221,37 @@ h1 i { color: var(--copper); }
   .accessibility-options { position: static; margin-top: .35rem; }
   :root[data-large-text="true"] h1 { font-size: clamp(2.15rem, 10vw, 3rem); }
 }
+
+.section-menu { position: relative; }
+.menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 2.75rem;
+  padding: .45rem .8rem;
+  border: 1px solid var(--control-line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+.menu-toggle:hover, .menu-toggle[aria-expanded="true"] { border-color: var(--copper); color: var(--copper); }
+.menu-icon { display: grid; gap: 3px; width: 1rem; }
+.menu-icon span { height: 2px; background: currentColor; }
+.section-links { display: flex; flex-wrap: wrap; gap: .2rem .8rem; }
+.menu-toggle:not([hidden]) + .section-links {
+  position: absolute;
+  inset: 100% auto auto 0;
+  z-index: 5;
+  display: grid;
+  gap: 0;
+  min-width: max-content;
+  padding: .35rem;
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  background: var(--surface);
+}
+.menu-toggle:not([hidden]) + .section-links a { padding-inline: .65rem; border-radius: .45rem; }
+.menu-toggle:not([hidden]) + .section-links a:hover { background: var(--section); }
