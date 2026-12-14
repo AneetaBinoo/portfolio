@@ -1,7 +1,7 @@
 :root {
-  --ink: #101c33;
-  --blue: #1745a5;
-  --ice: #edf4ff;
+  --ink: #192c35;
+  --blue: #24665e;
+  --ice: #f3f5ef;
   font-family: "Segoe UI", system-ui, sans-serif;
   color: var(--ink);
   background: var(--ice);
@@ -90,3 +90,41 @@ h1 { font-size: clamp(2.85rem, 7vw, 6.6rem); font-weight: 850; margin-block: .6r
 .research { background: var(--ink); color: var(--ice); }
 .research .role { border-color: var(--ice); }
 .research .role .label { color: inherit; }
+
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  color: var(--ice);
+  background: var(--ink);
+}
+[hidden] { display: none !important; }
+.theme-toggle, .project-filters button {
+  min-height: 2.75rem;
+  padding: .35rem .8rem;
+  border: 1px solid currentColor;
+  border-radius: .3rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.theme-toggle:focus-visible, .project-filters button:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+.theme-toggle[aria-pressed="true"], .project-filters button[aria-pressed="true"] {
+  background: var(--ice);
+  color: var(--ink);
+  border-color: var(--ice);
+}
+.project-filters { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: 1.25rem; }
+.coursework { margin-top: .7rem; }
+.education article + article { margin-top: 1.4rem; }
+[data-theme="dark"] .role,
+[data-theme="dark"] .research { border-color: var(--ice); }
+[data-theme="dark"] .role .label,
+[data-theme="dark"] .skills dt { color: var(--ice); }
+@media (max-width: 500px) {
+  nav { align-items: flex-start; }
+  .links { min-width: 0; flex: 1 1 14rem; justify-content: flex-end; }
+}
