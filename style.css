@@ -38,7 +38,7 @@
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
-html { scroll-padding-top: 6rem; }
+html { scroll-padding-top: 7rem; }
 body { margin: 0; }
 ::selection { background: var(--button); color: var(--button-text); }
 a { color: inherit; text-underline-offset: .22em; }
@@ -54,7 +54,7 @@ h3 { font-size: 1.35rem; }
 .top { position: sticky; top: 0; z-index: 3; background: var(--header); border-bottom: 1px solid var(--line); backdrop-filter: blur(14px); }
 nav { min-height: 4.25rem; display: flex; justify-content: space-between; gap: .5rem 1.25rem; align-items: center; flex-wrap: wrap; padding-block: .6rem; }
 .brand { font-weight: 800; font-size: 1.4rem; letter-spacing: -.06em; text-decoration: none; }
-.brand span, h1 span { color: var(--copper); }
+.brand i, h1 span { color: var(--copper); }
 .links, .actions { display: flex; flex-wrap: wrap; gap: .65rem 1.15rem; align-items: center; }
 .links { font-size: .9rem; }
 .links a { text-decoration: none; }
