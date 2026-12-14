@@ -36,13 +36,19 @@
     const filters = document.querySelector('.project-filters');
     const buttons = [...filters.querySelectorAll('button')];
     const cards = document.querySelectorAll('.cards article');
+    const status = document.querySelector('#project-status');
     filters.hidden = false;
     filters.addEventListener('click', event => {
       const selected = event.target.closest('button[data-filter]');
       if (!selected) return;
       const category = selected.dataset.filter;
       for (const button of buttons) button.setAttribute('aria-pressed', String(button === selected));
-      for (const card of cards) card.hidden = category !== 'all' && card.dataset.category !== category;
+      let visible = 0;
+      for (const card of cards) {
+        card.hidden = category !== 'all' && card.dataset.category !== category;
+        if (!card.hidden) visible++;
+      }
+      status.textContent = 'Showing ' + visible + ' of ' + cards.length + ' projects.';
     });
   });
 })();
