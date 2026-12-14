@@ -1,5 +1,5 @@
 (() => {
-  const preferenceKey = 'aneeta-portfolio-theme';
+  const preferenceKey = 'aneeta-portfolio-theme-v2';
   let preference;
   try {
     const saved = localStorage.getItem(preferenceKey);
