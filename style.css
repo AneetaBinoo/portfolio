@@ -187,3 +187,37 @@ h1 i { color: var(--copper); }
   white-space: nowrap;
   border: 0;
 }
+
+.accessibility { position: relative; }
+.accessibility summary {
+  cursor: pointer;
+  padding: .55rem .8rem;
+  border: 1px solid var(--control-line);
+  border-radius: 999px;
+  font-weight: 650;
+}
+.accessibility-options {
+  position: absolute;
+  inset: calc(100% + .5rem) 0 auto auto;
+  z-index: 4;
+  min-width: max-content;
+  padding: .85rem;
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  background: var(--surface);
+}
+.accessibility-options label,
+.accessibility-options a { display: flex; align-items: center; gap: .5rem; min-height: 2.75rem; }
+.accessibility-options input { width: 1.15em; height: 1.15em; accent-color: var(--copper); }
+:root[data-large-text="true"] { font-size: 120%; }
+:root[data-high-contrast="true"] {
+  --muted: var(--text);
+  --line: var(--text);
+  --control-line: var(--text);
+  --hero-light: transparent;
+  --hero-warm: transparent;
+}
+@media (max-width: 500px) {
+  .accessibility-options { position: static; margin-top: .35rem; }
+  :root[data-large-text="true"] h1 { font-size: clamp(2.15rem, 10vw, 3rem); }
+}

@@ -33,6 +33,39 @@
       applyTheme();
     });
 
+    const accessibility = document.querySelector('.accessibility');
+    for (const input of accessibility.querySelectorAll('[data-setting]')) {
+      const setting = input.dataset.setting;
+      const storageKey = 'aneeta-portfolio-' + setting;
+      try {
+        input.checked = localStorage.getItem(storageKey) === 'true';
+      } catch {
+        // Browser storage is optional.
+      }
+      const applySetting = () => {
+        document.documentElement.dataset[setting] = String(input.checked);
+      };
+      applySetting();
+      input.addEventListener('change', () => {
+        applySetting();
+        try {
+          localStorage.setItem(storageKey, String(input.checked));
+        } catch {
+          // The current page still honors the choice.
+        }
+      });
+    }
+    accessibility.hidden = false;
+    accessibility.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && accessibility.open) {
+        accessibility.open = false;
+        accessibility.querySelector('summary').focus();
+      }
+    });
+    accessibility.querySelector('a').addEventListener('click', () => {
+      accessibility.open = false;
+    });
+
     const filters = document.querySelector('.project-filters');
     const buttons = [...filters.querySelectorAll('button')];
     const cards = document.querySelectorAll('.cards article');
