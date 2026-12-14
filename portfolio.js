@@ -1,6 +1,5 @@
 (() => {
   const preferenceKey = 'aneeta-portfolio-theme';
-  const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
   let preference;
   try {
     const saved = localStorage.getItem(preferenceKey);
@@ -11,13 +10,12 @@
 
   let toggle;
   function applyTheme() {
-    const dark = preference ? preference === 'dark' : systemTheme.matches;
+    const dark = preference === 'dark';
     document.documentElement.dataset.theme = dark ? 'dark' : 'light';
     toggle?.setAttribute('aria-pressed', String(dark));
   }
 
   applyTheme();
-  systemTheme.addEventListener('change', applyTheme);
 
   document.addEventListener('DOMContentLoaded', () => {
     toggle = document.querySelector('.theme-toggle');
@@ -75,7 +73,7 @@
       setMenuOpen(false);
       const section = document.getElementById(link.hash.slice(1));
       if (section) {
-        section.setAttribute('tabindex', '-1');
+        if (link.hash !== '#top') section.setAttribute('tabindex', '-1');
         section.focus({ preventScroll: true });
       }
     });
