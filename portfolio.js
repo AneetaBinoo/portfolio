@@ -1,22 +1,4 @@
 (() => {
-  // Redirect bookmarks created before the sections became separate pages.
-  if (document.documentElement.hasAttribute('data-portfolio-home')) {
-    const legacyPages = new Map([
-      ['#research', 'research.html'],
-      ['#work', 'projects.html'],
-      ['#publications', 'publications.html'],
-      ['#experience', 'experience.html'],
-      ['#education', 'education.html'],
-      ['#contact', 'contact.html'],
-    ]);
-    function redirectLegacyPage() {
-      const target = legacyPages.get(location.hash);
-      if (target) location.replace(target);
-    }
-    redirectLegacyPage();
-    window.addEventListener('hashchange', redirectLegacyPage);
-  }
-
   const preferenceKey = 'aneeta-portfolio-theme';
   const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
   let preference;
@@ -52,7 +34,6 @@
     });
 
     const filters = document.querySelector('.project-filters');
-    if (!filters) return;
     const buttons = [...filters.querySelectorAll('button')];
     const cards = document.querySelectorAll('.cards article');
     filters.hidden = false;

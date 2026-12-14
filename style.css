@@ -173,18 +173,3 @@ h1 { font-size: clamp(3rem, 7.6vw, 6.65rem); font-weight: 820; letter-spacing: -
 }
 
 .education .gpa { color: var(--copper); font-style: italic; font-weight: 700; white-space: nowrap; }
-
-.links [aria-current="page"] { color: var(--copper); font-weight: 700; text-decoration: underline; }
-.inner-page { min-height: calc(100vh - 4.25rem); }
-.inner-page .section { min-height: inherit; }
-.inner-page h1 {
-  font-size: clamp(2.35rem, 6vw, 4.5rem);
-  letter-spacing: -.055em;
-  margin: 0 0 1.45rem;
-}
-@media (min-width: 850px) {
-  :is(.intro, .role div:nth-child(2) > p, .cards article > p:nth-of-type(2), .coursework) {
-    text-align: justify;
-    hyphens: auto;
-  }
-}

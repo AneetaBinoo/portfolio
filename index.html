@@ -1,19 +1,19 @@
 <!doctype html>
-<html lang="en" data-portfolio-home>
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Aneeta Binoo Joseph, software engineer specializing in Java, Spring Boot and cloud delivery, with graduate research in AI security and MLOps.">
   <title>Aneeta Binoo Joseph | Software Engineer</title>
-  <script src="portfolio.js?v=pages"></script>
-  <link rel="stylesheet" href="style.css?v=pages">
+  <script src="portfolio.js"></script>
+  <link rel="stylesheet" href="style.css?v=gpa">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="top">
     <nav class="wrap" aria-label="Main navigation">
-      <a class="brand" href="index.html" aria-label="Aneeta Binoo Joseph, home">Aneeta Binoo <i>Joseph</i></a>
-      <div class="links"><a href="index.html" aria-current="page">Overview</a><a href="research.html">Research</a><a href="projects.html">Projects</a><a href="publications.html">Publications</a><a href="experience.html">Experience</a><a href="education.html">Education</a><a href="contact.html">Contact</a><button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden><span class="theme-moon" aria-hidden="true">☾</span><span class="theme-sun" aria-hidden="true">☀</span></button></div>
+      <a class="brand" href="#main" aria-label="Aneeta Binoo Joseph, home">Aneeta Binoo <i>Joseph</i></a>
+      <div class="links"><a href="#overview">Overview</a><a href="#research">Research</a><a href="#work">Projects</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a><button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden><span class="theme-moon" aria-hidden="true">☾</span><span class="theme-sun" aria-hidden="true">☀</span></button></div>
     </nav>
   </header>
   <main id="main">
@@ -23,7 +23,7 @@
           <p class="label">Software engineer and AI security researcher · Abu Dhabi, UAE</p>
           <h1 id="name">Aneeta<br>Binoo Joseph</h1>
           <p class="intro">I build backend services with Java and Spring Boot and study how AI can support security decisions through evidence and policy checks.</p>
-          <div class="actions"><a class="button light" href="research.html">Explore my research</a><a class="button outline" href="projects.html">Explore my projects</a><a class="button outline" href="contact.html">Get in touch</a><a class="button outline" href="https://github.com/AneetaBinoo" aria-label="GitHub profile">GitHub</a></div>
+          <div class="actions"><a class="button light" href="#research">Explore my research</a><a class="button outline" href="#work">Explore my projects</a><a class="button outline" href="#contact">Get in touch</a><a class="button outline" href="https://github.com/AneetaBinoo" aria-label="GitHub profile">GitHub</a></div>
         </div>
         <img class="portrait" src="aneeta-portrait-retouched.png" alt="Aneeta Binoo Joseph beside the University of Alabama A" fetchpriority="high">
       </div>
@@ -42,11 +42,102 @@
     <section class="wrap section overview" id="overview" aria-labelledby="overview-title">
       <h2 id="overview-title">What I work on</h2>
       <div class="overview-grid">
-        <a href="research.html"><h3>AI security and MLOps</h3><p>LLM evaluation, policy authorization, and secure machine learning workflows.</p></a>
-        <a href="experience.html"><h3>Backend and cloud engineering</h3><p>Spring Boot services, SQL performance, and AWS delivery.</p></a>
-        <a href="projects.html"><h3>Applied projects</h3><p>Vehicle communications, .NET access control, and machine learning.</p></a>
+        <a href="#research"><h3>AI security and MLOps</h3><p>LLM evaluation, policy authorization, and secure machine learning workflows.</p></a>
+        <a href="#experience"><h3>Backend and cloud engineering</h3><p>Spring Boot services, SQL performance, and AWS delivery.</p></a>
+        <a href="#work"><h3>Applied projects</h3><p>Vehicle communications, .NET access control, and machine learning.</p></a>
       </div>
     </section>
+
+    <section class="section research" id="research" aria-labelledby="research-title">
+      <div class="wrap">
+        <h2 id="research-title">Research experience</h2>
+        <div class="role">
+          <div><p class="label">Jan 2026 – Dec 2026</p><p>Patent Lab<br>University of Alabama</p></div>
+          <div><h3>Research Assistant, AI Security and MLOps</h3><p>Researched how language-model agents can use evidence and policy checks to support cyber threat intelligence decisions. Explored secure workflows for running machine learning across cloud platforms.</p></div>
+        </div>
+        <div class="role">
+          <div><p class="label">Jun 2024 – Jan 2026</p><p>Alabama Transportation Institute<br>University of Alabama</p></div>
+          <div><h3>Research Assistant</h3><p>Built a Raspberry Pi-based vehicle-to-everything communication hub using Python, Rust, and J2735 MAP files.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="work section" id="work">
+      <div class="wrap">
+        <h2>Selected projects</h2>
+        <div class="project-filters" aria-label="Filter projects" role="group" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All projects</button>
+          <button type="button" data-filter="ai" aria-pressed="false">AI and research</button>
+          <button type="button" data-filter="systems" aria-pressed="false">Backend and systems</button>
+        </div>
+        <div class="cards">
+          <article data-category="ai"><p class="label">Patent Lab · University of Alabama</p><h3>DeepCTI</h3><p>Researched how language-model agents can use evidence and policy checks to support cyber threat intelligence decisions. The work also explored MLOps and secure multi-cloud machine learning workflows.</p><p class="detail">LLM evaluation · Policy authorization · MLOps</p><a href="#publications">See publication details</a></article>
+          <article data-category="systems"><p class="label">Alabama Transportation Institute</p><h3>Vehicle-to-everything communication hub</h3><p>Built a Raspberry Pi-based V2X communication hub using Python, Rust, and J2735 MAP files during a research assistantship at the University of Alabama.</p><p class="detail">Raspberry Pi · Python · Rust · J2735</p></article>
+          <article data-category="ai"><p class="label">Accessibility project</p><h3>Indian banknote identification</h3><p>Built a system to identify Indian banknotes for people with visual impairments using VGG16 and machine learning classifiers, improving identification accuracy by 35%.</p><p class="detail">Python · TensorFlow · Keras · VGG16</p></article>
+          <article data-category="systems">
+            <p class="label">Center for Advanced Public Safety</p>
+            <h3>Authentication and authorization in C#/.NET</h3>
+            <p>Tested authentication features in .NET APIs and collaborated on access-control improvements. The work covered identity verification and authorization for application resources.</p>
+            <p class="detail">C# · .NET · API testing · Access control</p>
+          </article>
+          <article data-category="ai">
+            <p class="label">Scientific machine learning</p>
+            <h3>Physics-Informed Neural Networks</h3>
+            <p>A study of how neural networks can use governing equations and boundary conditions alongside data to model physical processes.</p>
+            <p class="detail">PINNs · Differential equations · Physics constraints</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section publications" id="publications" aria-labelledby="publications-title">
+      <div class="wrap">
+        <h2 id="publications-title">Publications</h2>
+        <article class="role">
+          <p class="label">IEEE Big Data 2026</p>
+          <h3>DeepCTI: Predict to Explore, Verify to Commit in Evidence-Gated Vulnerability Response</h3>
+        </article>
+        <article class="role">
+          <p class="label">Computer vision</p>
+          <h3>Deep Learning Based Indian Currency Detection for Visually Challenged using VGG16</h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="experience">
+      <h2>Professional experience</h2>
+        <div class="role">
+          <div><p class="label">Jan 2024 – May 2024</p><p>Center for Advanced Public Safety<br>University of Alabama</p></div>
+          <div><h3>Backend Developer</h3><p>Worked on C# and .NET APIs, tested authentication features, and collaborated on improving authorization and access controls.</p></div>
+        </div>
+      <div class="role"><div><p class="label">Jul 2022 – Jul 2023</p><p>Open Leaves LLP</p></div><div><h3>Senior Software Engineer</h3><p>Led a five-person Agile team building Java and Spring Boot applications. Coordinated sprint planning and code reviews, integrated AWS services, and improved CI/CD pipelines to shorten deployments and reduce downtime.</p></div></div>
+      <div class="role"><div><p class="label">May 2021 – Apr 2022</p><p>Allianz Technology</p></div><div><h3>Application Developer</h3><p>Developed Spring Boot features and tuned SQL queries, improving application performance by 20%. Worked with developers and testers to improve code quality, reducing defects by 15%.</p></div></div>
+      <div class="role"><div><p class="label">Sep 2020 – Mar 2021</p><p>MIT Software Services</p></div><div><h3>Java Developer</h3><p>Developed and supported production Java applications. Diagnosed issues and supported releases using Java and SQL, sustaining 99.9% uptime.</p></div></div>
+    </section>
+
+    <section class="wrap section qualifications" aria-label="Skills and education">
+      <div><h2>Technical skills</h2><dl class="skills"><dt>Backend</dt><dd>Java, Spring Boot, Spring MVC, REST APIs, SQL, MySQL, C# and .NET</dd><dt>Cloud and delivery</dt><dd>AWS, Docker, Kubernetes, Jenkins, Maven, Git and CI/CD</dd><dt>AI and machine learning</dt><dd>Python, TensorFlow, Keras, VGG16, computer vision, support vector machines, naive Bayes and k-nearest neighbors</dd><dt>AI security and MLOps</dt><dd>LLM agents and evaluation, Ollama, cyber threat intelligence, Cedar policy authorization and secure multi-cloud ML workflows</dd></dl></div>
+      <div class="education" id="education">
+        <h2>Education</h2>
+        <article>
+          <h3>M.S. in Computer Science</h3>
+          <p>University of Alabama · 2025 · <em class="gpa">GPA 3.8/4</em></p>
+          <p class="coursework"><strong>Selected coursework</strong><br>Deep Generative Modeling for Physical Processes, Intelligent Robotics, Brain–Computer Interface, Computer Security, and Cryptography.</p>
+        </article>
+        <article>
+          <h3>B.Tech. in Computer Science and Engineering</h3>
+          <p>Younus College of Engineering and Technology · 2020 · <em class="gpa">GPA 3.6/4</em></p>
+          <p class="coursework"><strong>Selected coursework</strong><br>Machine Learning, Design and Analysis of Algorithms, Differential Equations, Distributed Computing, and Principles of Database Design.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="contact section" id="contact">
+      <div class="wrap contact-grid">
+        <div><h2>Get in touch</h2><p>For software engineering opportunities in backend development and cloud engineering.</p></div>
+        <div class="actions"><a class="button light" href="mailto:aneetabino@gmail.com">Email Aneeta</a><a class="button outline" href="https://www.linkedin.com/in/aneeta-binoo-joseph-088752186">LinkedIn profile</a><a class="button outline" href="https://github.com/AneetaBinoo">GitHub</a></div>
+      </div>
+    </footer>
   </main>
 </body>
 </html>
